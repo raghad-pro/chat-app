@@ -1,0 +1,101 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-transform: capitalize;
+  scroll-behavior: smooth;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+#hero .container {
+  width: 387px;
+  background-color: #514b4be3;
+  margin: 5rem auto;
+}
+#hero .container .box {
+  width: 100%;
+  height: 600px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+#hero .container .toast{
+      position: fixed;
+    width: fit-content;
+    padding: 10px 20px;
+    margin: auto;
+    background-color: #9ad535;
+    border-radius: 5px;
+    left: 50%;
+    transform: translate(-50%, -20px);
+    opacity: 0;
+ visibility: hidden;
+ transition: all 0.5s ease-in-out;
+   
+}
+#hero .container .toast.show{
+    opacity: 1;
+  visibility: visible;
+    transform: translate(-50%, 20px);
+}
+#hero .container .box p {
+  width: fit-content;
+  padding: 10px 20px;
+  background-color: #b9f369;
+  margin: 10px;
+  border-radius: 25px;
+  border-bottom-right-radius: 0;
+  position: relative;
+  cursor: pointer;
+}
+#hero .container .box p .delBtn{
+     content: "delete";
+    width: fit-content;
+    padding: 5px 10px;
+    color: red;
+    background-color: gray;
+    position: absolute;
+       top: -13px;
+    left: -66px;
+    border-radius: 5px;
+    text-decoration: none;
+    display: none;
+}
+#hero .container .box p.active .delBtn{
+    display: block;
+}
+#hero .container .msg {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 10px;
+  position: relative;
+}
+#hero .container .msg{padding: 10px;}
+#hero .container .msg input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 25px;
+  border: 1px solid #fff;
+  background: transparent;
+  color: #fff;
+  outline: none;
+  font-size: 13px;
+
+}
+#hero .container .msg input::placeholder {
+  color: #ffffffd3;
+}
+#hero .container .msg a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 5px;
+  position: absolute;
+ right: 7px;
+    top: 12px;
+}
+
